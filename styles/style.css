@@ -1,0 +1,27 @@
+html {
+    color: #d6dae6;
+}
+
+img {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    width: 25%;
+    background-color: #e6ecfc;
+    border-radius: 15px;
+}
+
+h1, h3 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+body {
+    background-color: #3f4b57;
+    margin: 5vh 10vw 10vh 10vw;
+}
+
+p {
+    margin-left: 5vw;
+    margin-right: 5vw;
+}
